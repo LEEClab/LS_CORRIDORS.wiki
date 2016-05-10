@@ -24,7 +24,7 @@ Contributors:
 + Juliana Silveira dos Santos <<juliana.silveiradossantos@gmail.com>>
 + Felipe Martello <<felipemartello@gmail.com>>
 
-## Compiling (dynamically) from source
+# Installation and Usage
 
 These instruction describe the dynamic compilation of Zonation 4.0.0 on Ubuntu 14.04 (Trusty Tahr). Instructions have 
 not been tested on other distributions/versions. For a set of bash scripts automating the steps below, please see 
