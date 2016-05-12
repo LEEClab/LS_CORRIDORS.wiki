@@ -12,7 +12,7 @@ The software runs in a [GRASS GIS environment](https://grass.osgeo.org/) (curren
 
 The package runs in Ubuntu Linux (version 12.04 or later) and Windows (XP, 7, 8) platforms, but versions for MacOS will also be made available soon.
 
-You can also find information about LSCOrridos [here](http://www.leec.eco.br/softwares/lscorr). LSCorridors was developed and is maintained by the [Spatial Ecology and Conservation Lab](http://leec.eco.br/) (LEEC), at Universidade Estadual Paulista, Rio Claro, SP, Brazil.
+You can also find information about LSCorridos [here](http://www.leec.eco.br/softwares/lscorr). LSCorridors was developed and is maintained by the [Spatial Ecology and Conservation Lab](http://leec.eco.br/) (LEEC), at Universidade Estadual Paulista, Rio Claro, SP, Brazil.
 
 ## Authors and contributors
 
