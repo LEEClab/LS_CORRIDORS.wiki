@@ -1,4 +1,6 @@
-# LandScape Corridors
+![](https://github.com/LEEClab/LS_CORRIDORS/blob/master/images/img_lscorr.jpg)
+
+
 
 Welcome to the LSCorridors wiki!
 
