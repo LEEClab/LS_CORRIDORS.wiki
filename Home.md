@@ -3,15 +3,16 @@
 Welcome to the LSCorridors wiki!
 
 LandScape Corridors (LSCorridors) is a free and open source package developed in Python 
-that simulates multiples functional ecological corridors. It uses a resistance surface map 
+that simulates multiple functional ecological corridors. It uses a resistance surface map 
 to generate multiple corridors between multiple
 source-target locations inside the map. To accomplish that, it uses species
 habitat requirement information and a least-cost path algorithm. The package also includes
 stochasticity at different levels and enables different simulation methods.
 The software runs in a [GRASS GIS environment](https://grass.osgeo.org/) (currently, GRASS 7.0.x).
 
-LSCorridors was developed and is maintained by the Spatial Ecology and Conservation Lab, 
-at Universidade Estadual Paulista, Rio Claro, SP, Brazil.
+The package runs in Ubuntu Linux (version 12.04 or later) and Windows (XP, 7, 8) platforms, but improvements for MacOS will also be made available soon.
+
+You can also find information about LSCOrridos [here](http://www.leec.eco.br/softwares/lscorr). LSCorridors was developed and is maintained by the [Spatial Ecology and Conservation Lab](http://leec.eco.br/) (LEEC), at Universidade Estadual Paulista, Rio Claro, SP, Brazil.
 
 ## Authors and contributors
 
