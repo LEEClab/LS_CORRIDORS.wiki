@@ -1,15 +1,17 @@
-Welcome to the LS_CORRIDORS wiki!
-
 # LandScape Corridors
 
-LSCorridors is a free and open source package developed in Python 
-that simulates multiples functional ecological corridors. It uses a surface of resistance
-to organismal movement to generate multiple corridors between multiple
-source-target locations inside the map. To accomplish that, it uses species
-habitat requirement information and a least-cost path algorithm.
-The software runs in a [GRASS GIS environment](https://grass.osgeo.org/).
+Welcome to the LSCorridors wiki!
 
-LSCorridors was developed and is maintained by the Spatial Ecology and Conservation Lab, at Universidade Estadual Paulista, Rio Claro, SP, Brazil.
+LandScape Corridors (LSCorridors) is a free and open source package developed in Python 
+that simulates multiples functional ecological corridors. It uses a resistance surface map 
+to generate multiple corridors between multiple
+source-target locations inside the map. To accomplish that, it uses species
+habitat requirement information and a least-cost path algorithm. The package also includes
+stochasticity at different levels and enables different simulation methods.
+The software runs in a [GRASS GIS environment](https://grass.osgeo.org/) (currently, GRASS 7.0.x).
+
+LSCorridors was developed and is maintained by the Spatial Ecology and Conservation Lab, 
+at Universidade Estadual Paulista, Rio Claro, SP, Brazil.
 
 ## Authors and contributors
 
@@ -23,19 +25,20 @@ Contributors:
 + Bernardo B. S. Niebuhr <<bernardo_brandaum@yahoo.com.br>>
 + Juliana Silveira dos Santos <<juliana.silveiradossantos@gmail.com>>
 + Felipe Martello <<felipemartello@gmail.com>>
++ Pavel Dodonov <<pdodonov@gmail.com>>
 
-# Installation and Usage
+## Citation
 
-These instruction describe the dynamic compilation of Zonation 4.0.0 on Ubuntu 14.04 (Trusty Tahr). Instructions have 
-not been tested on other distributions/versions. For a set of bash scripts automating the steps below, please see 
-[this repository](https://github.com/cbig/zig4-compilation-scripts). 
+Please cite LSCorridors when using the software in your work:
 
-#### 1. Install Zonation dependencies
+Ribeiro, J. W.; Santos, J. S.; Dodonov, P.; Martello, F.; Niebuhr, B. B. S.; Ribeiro, M. C. LandScape Corridors (LSCorridors): a new package for modeling ecological corridors based on landscape patterns and species requirements (under submission).
 
-```
-sudo apt-get update
+## LSCorridors Copyright and License Information
 
-sudo apt-get install cmake build-essential unzip libqt4-dev libfftw3-dev libqwt-dev libboost-all-dev libgdal-dev
-``` 
+LandScape Corridors (LSCorridos) is Copyright, 2015-2016 by John W. Ribeiro and Milton C. Ribeiro, and licensed under terms of the GNU General Public License (GPLv2). This includes all software, documentation, and associated materials.
 
-#### 2. Get Zonation sources
+LS Corridors is free and open source software, you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 2 of the license, or (at your discretion) any later version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details at [GNU Website](http://www.gnu.org/licenses/gpl-2.0.html).
+
+If you want to know more about free and open source software, look [this](https://en.wikipedia.org/wiki/Free_software) and (that)[https://en.wikipedia.org/wiki/Free_and_open-source_software].
