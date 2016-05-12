@@ -10,7 +10,7 @@ habitat requirement information and a least-cost path algorithm. The package als
 stochasticity at different levels and enables different simulation methods.
 The software runs in a [GRASS GIS environment](https://grass.osgeo.org/) (currently, GRASS 7.0.x).
 
-The package runs in Ubuntu Linux (version 12.04 or later) and Windows (XP, 7, 8) platforms, but improvements for MacOS will also be made available soon.
+The package runs in Ubuntu Linux (version 12.04 or later) and Windows (XP, 7, 8) platforms, but versions for MacOS will also be made available soon.
 
 You can also find information about LSCOrridos [here](http://www.leec.eco.br/softwares/lscorr). LSCorridors was developed and is maintained by the [Spatial Ecology and Conservation Lab](http://leec.eco.br/) (LEEC), at Universidade Estadual Paulista, Rio Claro, SP, Brazil.
 
