@@ -2,17 +2,48 @@
 
 ## Downloading
 
-You can clone LSCorridors in you computer:
+You can clone LSCorridors in you computer using `git` or [GitHub Desktop](https://desktop.github.com/):
 
 ```
 git https://github.com/LEEClab/LS_CORRIDORS.git
 ```
 
-Alternatively, you can download it as a [zip file](https://github.com/LEEClab/LS_CORRIDORS/archive/master.zip).
+Alternatively, you can download it as a [zip file](https://github.com/LEEClab/LS_CORRIDORS/archive/master.zip). In these case, unzip the package in your local folder of preference.
 
 ## Launching GRASS GIS
 
-After [installing GRASS](https://github.com/LEEClab/LS_CORRIDORS/wiki/Installation), you must execute GRASS. 
+After [installing GRASS](https://github.com/LEEClab/LS_CORRIDORS/wiki/Installation), you must execute it by clicking on GRASS 7.0 icon. This will open the GRASS terminal, where instructions and commands may be called by command line. After that, a “Welcome” window will open asking you about the folder to store the GRASS GIS location (GRASS is organized in projects or LOCATION, which store geographic information about the maps; each location can have one or more MAPSETS). You can also create a new location, so that you must set information of the maps to be used (Datum, Coordinate Reference System etc.). You can find information about GRASS initialization [here](https://grass.osgeo.org/grass70/manuals/helptext.html).
 
-Running LSCorridors on MS Windows
+## Running LSCorridors package
+
+First you have to change to the `_LS_Corridors_v1_0_stable` folder in your computer, where the source code is located (`LS_Corridors_v1_0.py`). Then, you may call the package:
+
+```
+# Change to code directory
+cd "C:/Github/LS_CORRIDORS/_LS_Corridors_v1_0_stable"
+
+# Run LSCorridors
+python LS_Corridors_v1_0.py
+```
+
+On MS Windows, you may have to change to the partition where the code is located before changing to its directory. E.g.:
+
+```
+D:
+cd "C:/LS_CORRIDORS/_LS_Corridors_v1_0_stable"
+```
+
+## Testing LSCorridors package
+
+To test the package and make sure it is running properly, instead of running the main code, you can run the script `test_LS_corridors.py`:
+
+```
+# Change to code directory
+cd "C:/Github/LS_CORRIDORS/_LS_Corridors_v1_0_stable"
+
+# Run test script
+python test_LS_corridors.py
+```
+If you have problems, you can contact us by e-mail or by opening an [issue](https://github.com/LEEClab/LS_CORRIDORS/issues).
+
 
