@@ -1,5 +1,5 @@
 ## [Home](Home)
-## [Brief description](Description)
+## [Brief description](LSCorridorsDescription)
 ## [Using LSCorridors](InstallationAndUsage)
 1. [Installation and Launching](InstallationAndLaunching)
   1. [Installing GRASS GIS](Installation)
