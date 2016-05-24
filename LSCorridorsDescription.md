@@ -10,4 +10,5 @@ There are three main components that are gathered with the algorithm to generate
 - Influence of the landscape: there are three methods for including landscape influence on local resistance (M2, M3, and M4), so that landscape composition in the surroundings of a corridor matters for its outline.
 
 For more information on the package details, look at the publication:
+
 Ribeiro, J. W.; Santos, J. S.; Dodonov, P.; Martello, F.; Niebuhr, B. B. S.; Ribeiro, M. C. LandScape Corridors (LSCorridors): a new package for modeling ecological corridors based on landscape patterns and species requirements (under submission).
