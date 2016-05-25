@@ -1,6 +1,6 @@
 # Preparing Inputs and Importing Maps into GRASS
 
-LSCorridors need two raster maps as input files: a resistance surface map and a map of patches that will be connected (source-target map, or simply ST map). These maps may be prepared outside GRASS (using other GIS softwares, for examplo).
+LSCorridors need two raster maps as input files: a resistance surface map and a map of patches that will be connected (source-target map, or simply ST map). These maps may be prepared outside GRASS (using other GIS softwares, for example).
 
 The former may be a result of a reclassification of a land use map using expert knowledge, a species distribution model output, or the result of the analysis of movement or gene flow for an organism, for instance.
 
