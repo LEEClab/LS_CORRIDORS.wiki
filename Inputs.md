@@ -10,7 +10,7 @@ The user may find two sets of resistance and ST maps in the [demonstration maps 
 
 ## Selecting resistance map
 
-There are two ways to selected the resistance map before running simulations: 1) selecting it in a specific folder using the button `Resistance Map` and importing it using the button `IMPORT FILES`; 2) if you had already imported the map to the GRASS database (look [here](https://grass.osgeo.org/grass70/manuals/rasterintro.html) and [here](https://grass.osgeo.org/grass70/manuals/r.in.gdal.html) to learn how to do that]) you can select it in “Resistance” field. 
+There are two ways to selected the resistance map before running simulations: 1) selecting it in a specific folder using the button `Resistance Map` and importing it using the button `IMPORT FILES`; 2) if the user has already imported the map to the GRASS database (look [here](https://grass.osgeo.org/grass70/manuals/rasterintro.html) and [here](https://grass.osgeo.org/grass70/manuals/r.in.gdal.html) to learn how to do that]) the map can be selected in the “Resistance” field. 
 
 As an illustrative example, we will use the first option. Click in the `select files` button beside the “Resistance Map” and inside the folder [`DB_demo`](https://github.com/LEEClab/LS_CORRIDORS/tree/master/DB_demo) select the file `Resistance_map1.img`. In the LSCorridors display the selected map name will be shown.
 
@@ -19,10 +19,20 @@ FIGURA MOSTRANDO ISSO
 
 ## Selecting habitat patches map
 
-As well as for the resistance map, there are two ways of selecting habitat patch map: 1) selecting the raster file in a specific folder in `Source-Target Map` button and importing it using `IMPORT FILES` button; 2) if you had already imported the map to the GRASS database you can select it in the `ST` field. 
+As well as for the resistance map, there are two ways of selecting habitat patch map: 1) selecting the raster file in a specific folder in `Source-Target Map` button and importing it using `IMPORT FILES` button; 2) if the user has already imported the map to the GRASS database it can be selected in the `ST` field. 
 
 As an illustrative example, we will use the first option. Click in the `select files` button besides the `Source-Target Map` and selected the `ST_map1.img` inside the [`DB_demo`](https://github.com/LEEClab/LS_CORRIDORS/tree/master/DB_demo) folder. The selected map will also appear in the LSCorridors display.
 
+After selected both Resistance and ST maps click in “IMPORT FILES” button: in the LSCorridors display it will appear the message “Importing rasters…”.
+
 !!!!!!!!!!!!!!!!
-FIGURA MOSTRANDO ISSO
-	After selected both maps click in “IMPORT” button 	(3 in figure LSCor): in the LSCorridors display it will appear the message “importing rasters…” (Figure import_map).
+FIGURAS MOSTRANDO ISSO
+
+## Listing Source-Target patches
+
+The following step is to define which combinations of patches the user wants to connect by simulated ecological corridors. There are also two ways to insert the list of Source-Target patches that will be connected: 1) manually, inserting the patch ID list in the “Enter a list manually” field; 2) selecting a `.txt` file with “READ LIST TXT” button. In both cases, the patch IDs must be separate by comma and all patches must have a subsequent pair, which means that the list must have an even number of patches. For example, the list `1,2,5,7` will set LSCorridors to connect patches 1 and 2 first, and 5 and 7 after that.
+
+As example, we will use the second option: click in “READ LIST TXT” button and select the “ST_list1.txt” file in the [`DB_demo`](https://github.com/LEEClab/LS_CORRIDORS/tree/master/DB_demo) folder. LSCorridors display it show the message “TXT Combinations” with the patch IDs.
+
+Still, if the user wants to generate corridors among all fragmented present in the habitat patches (ST) map, it is necessary to click “COMBINE ALL” button, but note that if the number of patches in the ST map is too extensive it may cause an excessive delay in the corridors processing.
+
