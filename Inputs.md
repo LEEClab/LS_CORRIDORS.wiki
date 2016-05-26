@@ -36,3 +36,5 @@ As example, we will use the second option: click in “READ LIST TXT” button a
 
 Still, if the user wants to generate corridors among all fragmented present in the habitat patches (ST) map, it is necessary to click “COMBINE ALL” button, but note that if the number of patches in the ST map is too extensive it may cause an excessive delay in the corridors processing.
 
+!!!!!!!!!!!!!!!!
+FIGURAS MOSTRANDO ISSO
