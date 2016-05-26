@@ -1,14 +1,30 @@
 # Brief description
 
+## The package
+
 LandScape Corridors (LSCorridors) is a free and open source package developed in Python that simulates multiple functional ecological corridors. 
 
 The input to run LSCorridors is a resistance surface map and a raster map of possible source-target patches, a set of regions that will be connected by the simulated corridors. LSCorridors uses these maps and a least-cost path algorithm to generate multiple ecological corridors.
 
 There are three main components that are gathered with the algorithm to generate ecological corridors:
 - Biological species information: this information is included in simulations by (i) defining the resistance map, i.e., classifying the landscape in the species' view, and (ii) defining the scale at which the landscape elements affect the species (this works only for methods M2, M3, and M4, take a look here).
-- Stochasticity: it is included in the model in two ways. First, there is variability in the initial (source) and final (target) positions of the corridors. The larger the size of sourge-target patches, the greater the variability in initial and final locations. Second, local resistance values are subject to random variation in each corridor simulation. Local variability in landscape resistance may be set by the user (parameter 'Variability').
+- Stochasticity: it is included in the model in two ways. First, there is variability in the initial (source) and final (target) positions of the corridors. The larger the size of source-target patches, the greater the variability in initial and final locations. Second, local resistance values are subject to random variation in each corridor simulation. Local variability in landscape resistance may be set by the user (parameter 'Variability').
 - Influence of the landscape: there are three methods for including landscape influence on local resistance (M2, M3, and M4), so that landscape composition in the surroundings of a corridor matters for its outline.
 
 For more information on the package details, look at the publication:
 
 Ribeiro, J. W.; Santos, J. S.; Dodonov, P.; Martello, F.; Niebuhr, B. B. S.; Ribeiro, M. C. LandScape Corridors (LSCorridors): a new package for modeling ecological corridors based on landscape patterns and species requirements (under submission).
+
+## The repository
+
+[This repository](https://github.com/LEEClab/LS_CORRIDORS) is organized in 5 folders:
+
+* `_LS_Corridors_v1_0_stable`: here you can find the main LSCorridors stable script (`LS_corridors_v1_0.py`), as well as scripts for testing LSCorridors (`test_LS_corridors.py`).
+* `old_versions`: old version of the code (before package release).
+* `DB_demo`: raster maps for testing and tutorials. This includes:
+   1. `Resistance_map1.img`: A resistance map in Rio de Janeiro state, Brazil, inside the [Golden Lion Tamarin](http://www.iucnredlist.org/details/11506/0) (GLT) occurrence region. The map was classified based on LANDSAT images; resistance values were defined using expert knowledge on GLT mobility for each land use class.
+   2. `ST_map1.img` and `ST_list1.txt`: A raster of source-target patches inside the area of `Resistance_map1` and list of three possible source-target combinations.
+   3. `Resistance_map2.tif`: A resistance map in São Paulo state, Brazil, ...
+   4. `ST_map2.tif`: A raster map of source-target patches inside the area of `Resistance_map2`
+* `GIS_DB_Demo_location`: GRASS GIS project location for demonstration and testing. The geographic information settings agree with `Resistance_map1.img`.
+* `images`: images for LSCorridors wiki.
