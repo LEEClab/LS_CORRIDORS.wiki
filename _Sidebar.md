@@ -9,6 +9,6 @@
 4. [Running simulations](RunningSimulations)
 5. [Analysing output](Outputs)
 
-## [About the LSCorridors team](LisSCorridorsTeam)
+## [About the LSCorridors team](LSCorridorsTeam)
 ## [Contact us](Contact)
 ## [Visit LEEC lab website](http://leec.eco.br)
