@@ -11,5 +11,5 @@
 6. [PDF manual](LSCorridosManual)
 
 ## [About the LSCorridors team](LSCorridorsTeam)
-## [Contact us](Contact)
+## [Contact us](ContactUs)
 ## [Visit LEEC lab website](http://leec.eco.br)
