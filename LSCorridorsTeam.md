@@ -14,7 +14,7 @@ Assistant professor at São Paulo State University - Ecology Department. His int
 
 ## Contributors
 
-***Bernardo Brandão S. Niebuhr**
+**Bernardo Brandão S. Niebuhr**
 
 PhD student at the Ecology Department in Universidade Estadual Paulista. His research interests include landscape ecology, movement ecology, population and community dynamics, animal-plant interactions, and statistical and individual-based modeling in ecology.
 
