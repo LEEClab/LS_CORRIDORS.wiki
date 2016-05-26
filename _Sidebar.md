@@ -8,6 +8,7 @@
 3. [Parameter settings](ParameterSettings)
 4. [Running simulations](RunningSimulations)
 5. [Analysing output](Outputs)
+6. [PDF manual](LSCorridosManual)
 
 ## [About the LSCorridors team](LSCorridorsTeam)
 ## [Contact us](Contact)
