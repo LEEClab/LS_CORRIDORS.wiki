@@ -8,3 +8,6 @@
 3. [Parameter settings](ParameterSettings)
 4. [Running simulations](RunningSimulations)
 5. [Analysing output](Outputs)
+## [About the LSCorridors team](LisSCorridorsTeam)
+## [Contact us](Contact)
+## [Visit LEEC lab website](http://leec.eco.br)
