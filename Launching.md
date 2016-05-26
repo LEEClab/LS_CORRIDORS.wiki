@@ -16,7 +16,7 @@ After [installing GRASS](https://github.com/LEEClab/LS_CORRIDORS/wiki/Installati
 
 ## Running LSCorridors package
 
-First you have to change to the `_LS_Corridors_v1_0_stable` folder in your computer, where the source code is located (`LS_Corridors_v1_0.py`). Then, you may call the package:
+First you have to change to the `_LS_Corridors_v1_0_stable` folder in your computer, where the source code is located (`LS_Corridors_v1_0.py`). The code is the same for all Operational Systems. Then, you may call the package:
 
 ```
 # Change to code directory
@@ -35,8 +35,7 @@ cd "C:/LS_CORRIDORS/_LS_Corridors_v1_0_stable"
 
 ## Testing LSCorridors package
 
-To test the package and make sure it is running properly, instead of running the main code, you can run the script `test_LS_corridors.py`:
-
+To test the package and make sure it is running properly, you may first open GRASS directly on the location [GIS_DB_Demo_location](https://github.com/LEEClab/LS_CORRIDORS/tree/master/GIS_DB_Demo_location), which you download with LSCorridors and is already set with the geographical information of Resistance_map1 of the [demonstration maps database](https://github.com/LEEClab/LS_CORRIDORS/tree/master/DB_demo). Once inside GRASS, instead of running the main code, you can run the script `test_LS_corridors.py`:
 ```
 # Change to code directory
 cd "C:/Github/LS_CORRIDORS/_LS_Corridors_v1_0_stable"
