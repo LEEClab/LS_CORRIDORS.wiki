@@ -1,4 +1,4 @@
-# Downloading and Lauching LSCorridors
+# Downloading and Launching LSCorridors
 
 ## Downloading
 
