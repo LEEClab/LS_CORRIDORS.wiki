@@ -2,7 +2,7 @@
 
 ## Downloading
 
-You can clone LSCorridors in you computer using `git` or [GitHub Desktop](https://desktop.github.com/):
+You can clone LSCorridors in your computer using `git` or [GitHub Desktop](https://desktop.github.com/):
 
 ```
 git https://github.com/LEEClab/LS_CORRIDORS.git
