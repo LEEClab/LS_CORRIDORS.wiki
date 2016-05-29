@@ -14,8 +14,7 @@ Alternatively, you can download it as a [zip file](https://github.com/LEEClab/LS
 
 After [installing GRASS](https://github.com/LEEClab/LS_CORRIDORS/wiki/Installation), you must execute it by clicking on GRASS 7.0 icon. This will open the GRASS terminal, where instructions and commands may be called by command line. After that, a “Welcome” window will open asking you about the folder to store the GRASS GIS location (GRASS is organized in projects or LOCATIONs, which store geographic information about the maps; each location can have one or more MAPSETS). You can also create a new location, so that you must set information of the maps to be used (Datum, Coordinate Reference System etc.). You can find information about GRASS initialization [here](https://grass.osgeo.org/grass70/manuals/helptext.html).
 
-!!!!!!!!!!!!
-VOCÊS ACHAM QUE DEVEMOS COLOCAR AS FIGURAS DE INICIALIZAÇÃO DO GRASS AQUI? NO MANUAL PDF ACHO QUE É OK, MAS AQUI É TÃO SIMPLES CLICAR NOS LINKS ACIMA, E ELES ESTÃO RELATIVAMENTE BEM EXPLICADOS.... O QUE ACHAM?
+More information on creating a GRASS GIS project may be found in the [pdf tutorial](https://github.com/LEEClab/LS_CORRIDORS/wiki/LSCorridosManual).
 
 ## Running LSCorridors package
 
