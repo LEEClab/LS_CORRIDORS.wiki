@@ -14,8 +14,7 @@ There are two ways to selected the resistance map before running simulations: 1)
 
 As an illustrative example, we will use the first option. Click in the `select files` button beside the “Resistance Map” and inside the folder [`DB_demo`](https://github.com/LEEClab/LS_CORRIDORS/tree/master/DB_demo) select the file `Resistance_map1.img`. In the LSCorridors display the selected map name will be shown.
 
-!!!!!!!!!!!!!!!!
-FIGURA MOSTRANDO ISSO
+![Importing resistance map](https://github.com/LEEClab/LS_CORRIDORS/blob/master/images/Simulating_Corridors/a_Import_ResistanceMap.png)
 
 ## Selecting habitat patches map
 
@@ -25,8 +24,7 @@ As an illustrative example, we will use the first option. Click in the `select f
 
 After selected both Resistance and ST maps click in “IMPORT FILES” button: in the LSCorridors display it will appear the message “Importing rasters…”.
 
-!!!!!!!!!!!!!!!!
-FIGURAS MOSTRANDO ISSO
+![Importing ST map](https://github.com/LEEClab/LS_CORRIDORS/blob/master/images/Simulating_Corridors/b_Import_ST_map.png)
 
 ## Listing Source-Target patches
 
@@ -34,7 +32,8 @@ The following step is to define which combinations of patches the user wants to 
 
 As example, we will use the second option: click in “READ LIST TXT” button and select the “ST_list1.txt” file in the [`DB_demo`](https://github.com/LEEClab/LS_CORRIDORS/tree/master/DB_demo) folder. LSCorridors display it show the message “TXT Combinations” with the patch IDs.
 
+![Importing ST list]( LS_CORRIDORS/images/Simulating_Corridors/d_Import_ST_list.png )
+
 Still, if the user wants to generate corridors among all fragmented present in the habitat patches (ST) map, it is necessary to click “COMBINE ALL” button, but note that if the number of patches in the ST map is too extensive it may cause an excessive delay in the corridors processing.
 
-!!!!!!!!!!!!!!!!
-FIGURAS MOSTRANDO ISSO
+![All ST combinations]( LS_CORRIDORS/images/Simulating_Corridors/e_Combining_ST.png )
