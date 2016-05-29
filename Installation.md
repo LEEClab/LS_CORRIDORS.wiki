@@ -6,9 +6,6 @@ LSCorridors was developed and runs inside GRASS GIS environment, version 7.0.x. 
 
 GRASS GIS is available for different version of Windows. Download the `.exe` file and install it in your computer. More information on GRASS installation on Windows can be found [here](https://grass.osgeo.org/download/software/ms-windows/).
 
-!!!!!!!!!!!!!
-DEVEMOS COLOCAR A FIGURA DA INSTALAÇÃO DO GRASS AQUI, COMO NO MANUAL?
-
 ## Ubuntu Linux
 
 The installation of GRASS GIS in Ubuntu is simple. In the terminal, it is necessary to enter all following lines:
