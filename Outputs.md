@@ -34,4 +34,4 @@ In the output folder text files are generated. These files are descriptive data 
 
 ## Analyzing outputs
 
-Although LSCorridors generates one descriptive data file for each source-target patches, it is possible to aggregate all files in a single one. We prepared a [script]() that do this in R software. Other analyses of corridor output must be performed outside LSCorridors package, using the platform of your preference.
+Although LSCorridors generates one descriptive data file for each source-target patch, it is possible to aggregate all files in a single one. We prepared a [script](https://github.com/LEEClab/LS_CORRIDORS/blob/master/_LS_Corridors_v1_0_stable/gathering_LSCorridors_output.R) that do this in R software. Other analyses of corridor output must be performed outside LSCorridors package, using the platform of your preference.
