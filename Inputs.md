@@ -2,7 +2,7 @@
 
 LSCorridors need two raster maps as input files: a resistance surface map and a map of patches that will be connected (source-target map, or simply ST map). These maps may be prepared outside GRASS (using other GIS softwares, for example).
 
-The former may be a result of a reclassification of a land use map using expert knowledge, a species distribution model output, or the result of the analysis of movement or gene flow for an organism, for instance. They can represent the difficulty of organisms to cross (or the mortality probability in) different habitats.
+The former may be a result of a reclassification of a land use map using expert knowledge, a species distribution model output, or the result of the analysis of movement or gene flow for an organism, for instance. They can represent the difficulty of organisms to cross (or the mortality probability in) different habitats. More information on resistance maps may be found in [this paper](http://www.sciencedirect.com/science/article/pii/S0169204602002426).
 
 In the latter map, pixels of the same patch must be identified with a number without repetition. Although not necessary, another file that could be useful (and that may be imported into LSCorridors) is a list with the patches identification numbers (ID) that one wants to connect. Pixels not belonging to any patch must be assigned the NULL value.
 
