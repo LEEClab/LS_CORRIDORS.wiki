@@ -7,15 +7,20 @@ LSCorridors creates a set of output files per source-target (ST) pairs:
  
 The end of the names of both files and folders indicate the source-target patches simulated (e.g `Resistance_map1_S00012_T00004`, wherein source and target patches are respectively “12” and “4”).
 
-Also, maps summarizing the resulting corridors for all combination of source-target patches are generated.
+Also, maps summarizing the resulting corridors for all combination of source-target patches for each simulation method are generated.
 
 ## GIS files
 
-In the main output folder, a raster file (extension `.tif`) with all replicate corridors for each source-target pair. Also, inside each created folder (corresponding to each ST pair) a set of four GIS files are exported for each corridor simulated (extensions `.shp`, `.dbf`, `.prj` and `.shx`), which allows the user to open each simulated corridor as vector in GIS softwares.
+In the main output folder, a raster file (extension `.tif`) with all replicate corridors for each source-target pair, for each simulation method. Also, inside each created folder (corresponding to each ST pair) a set of four GIS files are exported for each corridor simulated (extensions `.shp`, `.dbf`, `.prj` and `.shx`), which allows the user to open each simulated corridor as vector in GIS softwares.
 
-Besides the results for each source-target pair, two raster files are exported in the main output folder, summarizing the simulation of the all replicated of simulated corridors for all source-target pairs:
+Besides the results for each source-target pair, a raster map is exported in the main output folder, summarizing the simulation of the all replicates of simulated corridors for all source-target pairs, for a given simulation method. This maps indicates the route selection frequency index (RSFI), i.e., it indicates the number of corridors that passed by each pixel of the map.
+
+<!---
+This is a comment
+Besides the results for each source-target pair, two raster files are exported in the main output folder, summarizing the simulation of the all replicates of simulated corridors for all source-target pairs:
    1. a `...CorrJoin.tif` map, in which all simulated corridors are gathered in one single raster map;
    2. a `...LargeZone_Corridors.tif` map, which takes into account the number of corridors that passes by each pixel and assigns to them a route selection frequency index (RSFI).
+--->
 
 ## Descriptive data files
 
