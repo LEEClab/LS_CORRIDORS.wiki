@@ -28,7 +28,7 @@ Ribeiro, J. W.; Santos, J. S.; Dodonov, P.; Martello, F.; Niebuhr, B. B. S.; Rib
 * [`DB_demo`](https://github.com/LEEClab/LS_CORRIDORS/tree/master/DB_demo): raster maps for testing and tutorials. This includes:
    1. `Resistance_map1.img`: A resistance map in Rio de Janeiro state, Brazil, inside the [Golden Lion Tamarin](http://www.iucnredlist.org/details/11506/0) (GLT) occurrence region. The map was classified based on [LANDSAT 7](http://landsat.usgs.gov/) satellite images; resistance values were defined using expert knowledge on GLT mobility for each land use class.
    2. `ST_map1.img` and `ST_list1.txt`: A raster of source-target patches inside the area of `Resistance_map1` and list of three possible source-target combinations.
-   3. `Resistance_map2.tif`: A resistance map in São Paulo state, Brazil, ...
+   3. `Resistance_map2.tif`: A resistance map in São Paulo state, Brazil; resistance values were defined for small mammals. More info (in portuguese) [here](http://urlib.net/rep/8JMKD3MGP5W34M/3H9N49E?ibiurl.language=pt-BR).
    4. `ST_map2.tif`: A raster map of source-target patches inside the area of `Resistance_map2`.
 * [`GIS_DB_Demo_location`](https://github.com/LEEClab/LS_CORRIDORS/tree/master/GIS_DB_Demo_location): GRASS GIS project location for demonstration and testing. The geographic information settings agree with `Resistance_map1.img`.
 * [`images`](https://github.com/LEEClab/LS_CORRIDORS/tree/master/images): images for LSCorridors wiki.
