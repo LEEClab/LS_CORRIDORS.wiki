@@ -8,7 +8,7 @@
 3. [Parameter settings](ParameterSettings)
 4. [Running simulations](RunningSimulations)
 5. [List of outputs](Outputs)
-6. [PDF manual](LSCorridosManual)
+6. [PDF manual](https://github.com/LEEClab/LS_CORRIDORS/blob/master/Tutorial_LSCorridors_v1_0_2016_06_d01.pdf)
 
 ## [About the LSCorridors team](LSCorridorsTeam)
 ## [Contact us](ContactUs)
