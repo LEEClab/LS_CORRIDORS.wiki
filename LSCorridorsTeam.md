@@ -16,12 +16,12 @@ Assistant professor at São Paulo State University - Ecology Department. His int
 
 **Bernardo Brandão S. Niebuhr**
 
-PhD student at the Ecology Department in Universidade Estadual Paulista. His research interests include landscape ecology, movement ecology, population and community dynamics, animal-plant interactions, and statistical and individual-based modeling in ecology.
+PhD candidate at the Ecology Department in Universidade Estadual Paulista. His research interests include landscape ecology, movement ecology, population and community dynamics, animal-plant interactions, and statistical and individual-based modelling in ecology.
 
 
 **Felipe Martello Ribeiro**
 
-PhD student at São Paulo State University - Ecology Department. His research interests include spatial, urban and functional ecology, biodiversity conservation, statistics, and spatial ecological models.
+PhD in Ecology at São Paulo State University. His research interests include spatial, urban and functional ecology, biodiversity conservation, statistics, and spatial ecological models.
 
 **Juliana Silveira dos Santos**
 
