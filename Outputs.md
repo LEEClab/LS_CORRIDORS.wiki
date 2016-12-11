@@ -27,8 +27,12 @@ Besides the results for each source-target pair, two raster files are exported i
 In the output folder text files are generated. These files are descriptive data of each source-target patch combination, whereas each row represents one simulation. The columns represents, respectively:
 
 1. `EXPERIMENT`: the "experiment info", which may be the name of the resistance map or the prefix of the output files defined by the user;
-2. `SIMULATION_METHOD`: the code of simulation method (M1, M2, M3, or M4);
-3. `SIMULATION_NUMBER`: the number of the simulation;
+2. `VARIABILITY`: the variability parameter used as input for corridor simulations;
+3. `SCALE`: the biological scale of landscape influence used as input for corridor simulations;
+4. `SIMULATION_METHOD`: the code of simulation method (MP, MLmin, MLavg, or MLmax);
+5. `SIMULATION_NUMBER`: the number of the simulation;
+6. `SOURCE`: the corridor source patch;
+7. `TARGET`: the corridor target patch;
 4. `LCP_LENGTH`: the length of the simulated corridor, in meters;
 5. `LCP_COST`: the cost of the corridor (sum of resistance values of each pixel through which the corridor passed);
 6. `EUCLIDEAN_DISTANCE`: the euclidian (straight line) distance between the points of the source and target patches.
