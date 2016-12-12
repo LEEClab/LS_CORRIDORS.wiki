@@ -1,13 +1,12 @@
 # Output files
 
-LSCorridors creates a set of output files per source-target (ST) pairs: 
-   1. a text (extension `.txt`) file with descriptive corridor information; 
-   2. a raster indicating all replicate corridors for the source-target pair;
-   3. a folder with vector version of the corridors for the source-target pair.
+LSCorridors creates two output files per source-target (ST) pairs: 
+   1. a raster indicating all replicate corridors for the source-target pair;
+   2. a folder with vector version of the corridors for the source-target pair.
  
-The end of the names of both files and folders indicate the source-target patches simulated (e.g `Resistance_map1_S00012_T00004`, wherein source and target patches are respectively “12” and “4”).
+The end of the names of both files and folders indicate the variability and scale parameters used as input, the source-target patches simulated, and the simulation method (e.g `Resistance_map1_var_5_0_scale_150_S_00012_T_00004_MP`, wherein variability and scale parameters are 5.0 and 150, source and target patches are respectively “12” and “4”, and the simulation method is "MP").
 
-Also, maps summarizing the resulting corridors for all combination of source-target patches for each simulation method are generated.
+Also, maps summarizing the resulting corridors for all combination of source-target patches for each simulation method are generated. A text (extension `.txt`) file with descriptive corridor information is generated with information about all simulations. 
 
 ## GIS files
 
