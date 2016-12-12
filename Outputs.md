@@ -10,7 +10,7 @@ Also, maps summarizing the resulting corridors for all combination of source-tar
 
 ## GIS files
 
-In the main output folder, a raster file (extension `.tif`) with all replicate corridors for each source-target pair, for each simulation method. Also, inside each created folder (corresponding to each ST pair) a set of four GIS files are exported for each corridor simulated (extensions `.shp`, `.dbf`, `.prj` and `.shx`), which allows the user to open each simulated corridor as vector in GIS softwares.
+In the main output folder, a raster file (extension `.tif`) is generated with all replicate corridors for each source-target pair, for each simulation method. Also, inside each created folder (corresponding to each ST pair) a set of four GIS files are exported for each corridor simulated (extensions `.shp`, `.dbf`, `.prj` and `.shx`), which allows the user to open each simulated corridor as vector in GIS softwares.
 
 Besides the results for each source-target pair, a raster map is exported in the main output folder, summarizing the simulation of the all replicates of simulated corridors for all source-target pairs, for a given simulation method. This maps indicates the route selection frequency index (RSFI), i.e., it indicates the number of corridors that passed by each pixel of the map.
 
@@ -23,7 +23,7 @@ Besides the results for each source-target pair, two raster files are exported i
 
 ## Descriptive data files
 
-In the output folder text files are generated. These files are descriptive data of each source-target patch combination, whereas each row represents one simulation. The columns represents, respectively:
+In the output folder a text file is generated. This file contains descriptive data of each source-target patch combination, each variability and scale value, and each simulation method, whereas each row represents one corridor simulation. The columns represent, respectively:
 
 1. `EXPERIMENT`: the "experiment info", which may be the name of the resistance map or the prefix of the output files defined by the user;
 2. `VARIABILITY`: the variability parameter used as input for corridor simulations;
@@ -32,14 +32,14 @@ In the output folder text files are generated. These files are descriptive data 
 5. `SIMULATION_NUMBER`: the number of the simulation;
 6. `SOURCE`: the corridor source patch;
 7. `TARGET`: the corridor target patch;
-4. `LCP_LENGTH`: the length of the simulated corridor, in meters;
-5. `LCP_COST`: the cost of the corridor (sum of resistance values of each pixel through which the corridor passed);
-6. `EUCLIDEAN_DISTANCE`: the euclidian (straight line) distance between the points of the source and target patches.
-7. `COORD_SOURCE_X`: the longitude coordinate of the point of the source patch;
-8. `COORD_SOURCE_Y`: the latitude coordinate of the point of the source patch;
-9. `COORD_TARGET_X`: the longitude coordinate of the point of the target patch;
-10. `COORD_TARGET_y`: the latitude coordinate of the point of the target patch.
+8. `LCP_LENGTH`: the length of the simulated corridor, in meters;
+9. `LCP_COST`: the cost of the corridor (sum of resistance values of each pixel through which the corridor passed);
+10. `EUCLIDEAN_DISTANCE`: the euclidian (straight line) distance between the points of the source and target patches.
+11. `COORD_SOURCE_X`: the longitude coordinate of the point of the source patch;
+12. `COORD_SOURCE_Y`: the latitude coordinate of the point of the source patch;
+13. `COORD_TARGET_X`: the longitude coordinate of the point of the target patch;
+14. `COORD_TARGET_y`: the latitude coordinate of the point of the target patch.
 
 ## Analyzing outputs
 
-Although LSCorridors generates one descriptive data file for each source-target patch, it is possible to aggregate all files in a single one. We prepared a [script](https://github.com/LEEClab/LS_CORRIDORS/blob/master/_LS_Corridors_v1_0_stable/gathering_LSCorridors_output.R) that do this in R software. Other analyses of corridor output must be performed outside LSCorridors package, using the platform of your preference.
+Using the GIS and text files generated as output by LSCorridors, the users may perform analyses of corridor output outside LSCorridors package, using the platform of one's preference.
