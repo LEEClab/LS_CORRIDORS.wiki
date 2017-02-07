@@ -36,7 +36,7 @@ Contributors:
 
 Please cite LSCorridors when using the software in your work:
 
-Ribeiro, J. W.; Santos, J. S.; Dodonov, P.; Martello, F.; Niebuhr, B. B. S.; Ribeiro, M. C. 2017. LandScape Corridors (LSCorridors): a new package for modeling ecological corridors based on landscape patterns and species requirements. Methods in Ecology and Evolution. doi: [10.1111/2041-210X.12750](http://onlinelibrary.wiley.com/doi/10.1111/2041-210X.12750/abstract).
+Ribeiro, J. W.; Santos, J. S.; Dodonov, P.; Martello, F.; Niebuhr, B. B.; Ribeiro, M. C. 2017. LandScape Corridors (LSCorridors): a new package for modeling ecological corridors based on landscape patterns and species requirements. Methods in Ecology and Evolution. doi: [10.1111/2041-210X.12750](http://onlinelibrary.wiley.com/doi/10.1111/2041-210X.12750/abstract).
 
 ## LSCorridors Copyright and License Information
 
