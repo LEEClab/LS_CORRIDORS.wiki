@@ -15,7 +15,7 @@ There are three main components that are gathered with the algorithm to generate
 
 For more information on the package details, look at the publication:
 
-Ribeiro, J. W.; Santos, J. S.; Dodonov, P.; Martello, F.; Niebuhr, B. B. S.; Ribeiro, M. C. LandScape Corridors (LSCorridors): a new package for modeling ecological corridors based on landscape patterns and species requirements (under submission).
+Ribeiro, J. W.; Santos, J. S.; Dodonov, P.; Martello, F.; Niebuhr, B. B. S.; Ribeiro, M. C. LandScape Corridors (LSCorridors): a new package for modeling ecological corridors based on landscape patterns and species requirements. Methods in Ecology and Evolution. doi: [10.1111/2041-210X.12750](http://onlinelibrary.wiley.com/doi/10.1111/2041-210X.12750/abstract).
 
 ## The repository
 
