@@ -21,6 +21,6 @@ GRASS GIS is also available for other Linux distributions, but we have not teste
 
 ## MacOS
 
-LSCorridors is still not available for MacOS (but almost there!).
+LSCorridors is still not available for MacOS (but almost there! If want to test LSCorridors in you Mac, please [contact us](https://github.com/LEEClab/LS_CORRIDORS/wiki#authors-and-contributors) that we may help you!).
 
 However, you can also install GRASS GIS in you computer. Take a look at instructions [here](https://grass.osgeo.org/download/software/mac-osx/). 
