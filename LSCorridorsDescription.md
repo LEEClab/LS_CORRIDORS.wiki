@@ -21,10 +21,10 @@ Ribeiro, J. W.; Santos, J. S.; Dodonov, P.; Martello, F.; Niebuhr, B. B. S.; Rib
 
 [This repository](https://github.com/LEEClab/LS_CORRIDORS) is organized in 5 folders:
 
-* [`_LS_Corridors_v1_0_stable`](https://github.com/LEEClab/LS_CORRIDORS/tree/master/_LS_Corridors_v1_0_stable): Here the main pieces of the LSCorridors stable code are located: 
-   1. `LS_corridors_v1_0.py`: main script.
+* [`_LS_Corridors_v1_0_0_stable`](https://github.com/LEEClab/LS_CORRIDORS/tree/master/_LS_Corridors_v1_0_0_stable): Here the main pieces of the LSCorridors stable code are located: 
+   1. `LS_corridors_v1_0_0.py`: main script.
    2. `test_LS_corridors.py`: testing script.
-   3. `gathering_LSCorridors_output.R`: a script for gathering LSCorridors output in a single data frame.
+   3. `gathering_LSCorridors_output.R`: a script for gathering LSCorridors output in a single data frame (outdated, used in old versions of the package; now all the simulated corridors information is saved in a single file).
 * [`old_versions`](https://github.com/LEEClab/LS_CORRIDORS/tree/master/old_versions): Old versions of the code (before package release).
 * [`DB_demo`](https://github.com/LEEClab/LS_CORRIDORS/tree/master/DB_demo): raster maps for testing and tutorials. This includes:
    1. `Resistance_map1.img`: A resistance map in Rio de Janeiro state, Brazil, inside the [Golden Lion Tamarin](http://www.iucnredlist.org/details/11506/0) (GLT) occurrence region. The map was classified based on [LANDSAT 7](http://landsat.usgs.gov/) satellite images; resistance values were defined using expert knowledge on GLT mobility for each land use class.
