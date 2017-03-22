@@ -4,7 +4,7 @@ LSCorridors was developed and runs inside GRASS GIS environment, version 7.0.x. 
 
 ## MS Windows
 
-GRASS GIS is available for different versions of Windows. Download the `.exe` file and install it in your computer. More information on GRASS installation on Windows can be found [here](https://grass.osgeo.org/download/software/ms-windows/).
+GRASS GIS is available for different versions of Windows. Download the `.exe` file and install it in your computer. Alternativelly, you may download the [OSGeo4W package](https://trac.osgeo.org/osgeo4w/), which includes QGIS, GDAL, GRASS and other GIS tools. More information on GRASS installation on Windows can be found [here](https://grass.osgeo.org/download/software/ms-windows/).
 
 ## Ubuntu Linux
 
@@ -15,9 +15,9 @@ sudo add-apt-repository ppa:ubuntugis/ubuntugis-unstable
 sudo apt-get update
 sudo apt-get install grass
 ```
-For more information, click [here](https://grass.osgeo.org/download/software/linux/).
+For more information or previous versions of GRASS, click [here](https://grass.osgeo.org/download/software/linux/).
 
-GRASS GIS is also available for other Linux distributions, but we have not tested LSCorridors on them. If you wish to test it, please informs us either by e-mail or by an [issue](https://github.com/LEEClab/LS_CORRIDORS/issues), so that we can include information about it here (thanks in advance!).
+GRASS GIS is also available for other Linux distributions, but we have not tested LSCorridors on them. If you wish to test it, please informs us either by e-mail or by an [issue](https://github.com/LEEClab/LS_CORRIDORS/issues), so that we can include information about it here (and thanks in advance!).
 
 ## MacOS
 
