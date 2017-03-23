@@ -1,6 +1,6 @@
 # LSCorridors parameters
 	
-There is a set of parameters that you must configured in LSCorridors before starting the simulations:
+There is a set of parameters that you must configure in LSCorridors before starting the simulations:
 
 * `Variability pattern`: set this value to choose the spatial variability among corridors replicates. The variability parameter indicates the amount of local stochasticity each pixel of the resistance map is subject to in each corridor simulation. It must be a real value greater than 1, and the stochasticity is greater the higher the variability parameter. The default is 2.0.
 
