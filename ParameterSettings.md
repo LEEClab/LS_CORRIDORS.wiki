@@ -6,9 +6,9 @@ There is a set of parameters that you must configure in LSCorridors before start
 
    Variability may also be added to the the simulations by varying the initial and final positions of the corridors inside a patch. If the user wants no variation, the size of the patches must be as smaller as possible (e.g., one pixel in size); as the size of the patches increase, this variability factor also increases.
 
-* `Biological scale`: set this value to define the scale of the species perception of the landscape - it determines at which extent the landscape composition influences local resistance and species movement probability. This parameter is used just in simulation methods MLmin, MLavg, and MLmax. This value is a real number, defined in meters, and its default value is 100.
+* `Biological scale`: set this value to define the scale of the species perception of the landscape - it determines at which extent the landscape composition influences local resistance and species movement probability. This parameter is used just in simulation methods MLmin, MLavg, and MLmax, which consider landscape influence. This value is a real number, defined in meters, and its default value is 100.
 
-* Replicate numbers and simulation methods: fields “MP”, “MLmin”, “MLavg” and “MLmax” represent each type of simulation method. The value that we put on it refers to the numbers of replicates that LSCorridors will simulate for each ST pair, for each method. The default is 15 for each method. The simulation methods are:
+* Replicate numbers and simulation methods: fields `MP`, `MLmin`, `MLavg` and `MLmax` represent each type of simulation method. The value the users put on it refers to the numbers of replicates that LSCorridors will simulate for each ST pair, for each method. The default is 15 for each method. The simulation methods are:
    * MP (Measures by Pixel): there is not an influence of landscape on local resistance (parameter `scale` is ignored).
 
    * MLmin (Measures by Landscape - minimum): before performing simulations, each resistance surface pixel is replaced by the **minimum** of pixel values inside a square window around it; the size of this window represents the spatial context influence and is controlled by the scale parameter.
