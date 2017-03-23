@@ -4,7 +4,7 @@
 
 Welcome to the LSCorridors wiki!
 
-LandScape Corridors (LSCorridors) is a free and open source package developed in Python 
+LandScape Corridors (LSCorridors) is a free and open-source package developed in Python 
 that simulates multiple functional ecological corridors. It uses a resistance surface map 
 to generate multiple corridors between multiple
 source-target locations inside the map. To accomplish that, it uses species
