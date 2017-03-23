@@ -1,6 +1,6 @@
 # About the LS Corridors Team
 
-LSCorridors was developed and is maintained by the [Spatial Ecology and Conservation Lab](http://leec.eco.br/) (LEEC), at Universidade Estadual Paulista, Rio Claro, SP, Brazil.
+LSCorridors was developed and is maintained by the [Spatial Ecology and Conservation Lab](http://leec.eco.br/) (LEEC), at Universidade Estadual Paulista, Rio Claro, SP, Brazil. If you also want to contribute, feel free to [contact us](https://github.com/LEEClab/LS_CORRIDORS/wiki#authors-and-contributors), open an [issue](https://github.com/LEEClab/LS_CORRIDORS/issues), or [fork](https://github.com/LEEClab/LS_CORRIDORS/fork) the repository to work inside the code.
 
 ## Authors
 
