@@ -8,7 +8,7 @@ You can clone LSCorridors in your computer using `git` or [GitHub Desktop](https
 git clone https://github.com/LEEClab/LS_CORRIDORS.git
 ```
 
-Alternatively, you can download it as a [zip file](https://github.com/LEEClab/LS_CORRIDORS/archive/master.zip). In this case, unzip the package in your local folder of preference.
+Alternatively, you can download it as a [zip file](https://github.com/LEEClab/LS_CORRIDORS/archive/v1.0.0.zip). In this case, unzip the package in your local folder of preference.
 
 ## Launching GRASS GIS
 
