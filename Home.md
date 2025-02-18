@@ -46,4 +46,4 @@ LSCorridors is free and open source software, you can redistribute it and/or mod
 
 This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details [here](http://www.gnu.org/licenses/gpl-2.0.html).
 
-If you want to know more about free and open source software, look [this](https://en.wikipedia.org/wiki/Free_software) and [that](https://en.wikipedia.org/wiki/Free_and_open-source_software).
+If you want to know mores about free and open source software, look [this](https://en.wikipedia.org/wiki/Free_software) and [that](https://en.wikipedia.org/wiki/Free_and_open-source_software).
